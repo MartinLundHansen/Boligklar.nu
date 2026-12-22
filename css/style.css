@@ -74,14 +74,12 @@ header {
 .hero {
   min-height: 100svh;
   color: var(--white);
-  background:
-    linear-gradient(90deg, rgba(17,26,21,.94) 0%, rgba(23,34,28,.82) 48%, rgba(23,34,28,.28) 100%),
-    url("../images/boligklar-hero.jpg") center/cover no-repeat;
+  background: var(--green);
   display: grid;
   place-items: center;
   position: relative;
   overflow: hidden;
-  padding: 140px 0 90px;
+  padding: 180px 0 90px;
 }
 
 .hero::before,
@@ -288,7 +286,7 @@ h2 {
 }
 
 .principle .number {
-  color: var(--gold);
+  color: #75664d;
   font-size: 13px;
   font-weight: 800;
 }
@@ -538,7 +536,7 @@ body .bk-service {
 }
 
 body .bk-service .number {
-  color: var(--gold);
+  color: #75664d;
   font-size: 13px;
   font-weight: 800;
 }
@@ -735,4 +733,35 @@ body .bk-package .button-primary:hover {
     padding: 35px 24px;
   }
 
+}
+
+/* =========================================
+   UNDERSIDER – MENU PÅ MØRKEGRØN BJÆLKE
+   ========================================= */
+
+body.subpage > header {
+  position: static;
+  padding: 20px 0;
+  background: var(--green);
+}
+
+body.subpage .nav-link { display: inline-block; }
+
+@media (max-width: 520px) {
+  body.subpage .nav { height: 80px; }
+}
+
+/* Bedre kontrast på små tekster */
+
+body .bk-package-heading .section-label { color: #54472f; }
+
+body .bk-package-heading > div:first-child > p:last-child { color: #3f4a43; }
+
+.contact .section-label { color: var(--gold); }
+
+/* Firmaoplysninger i bunden */
+
+.footer-company {
+  flex-basis: 100%;
+  color: rgba(255,255,255,.7);
 }
